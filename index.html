@@ -1,0 +1,299 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hillcrest Institute – Kayakuchi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter}
+
+body{
+background:#05060b;
+color:white;
+line-height:1.8;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(120deg,rgba(0,0,0,.9),rgba(0,0,0,.6)),
+url("https://images.unsplash.com/photo-1519452575417-564c1401ecc0") center/cover;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:40px;
+}
+
+.hero h1{
+font-size:70px;
+letter-spacing:4px;
+}
+
+.gold{
+background:linear-gradient(90deg,#d4af37,#ffd700);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+.hero p{margin-top:20px;font-size:22px}
+
+.badge{
+margin-top:25px;
+display:inline-block;
+padding:10px 28px;
+border-radius:50px;
+background:linear-gradient(90deg,#d4af37,#ffd700);
+color:black;
+font-weight:600;
+}
+
+/* GENERAL */
+
+section{padding:100px 10%}
+
+.title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+}
+
+/* CARDS */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:35px;
+}
+
+.card{
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,215,0,.2);
+border-radius:25px;
+padding:35px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 40px rgba(255,215,0,.25);
+}
+
+.card h3{
+color:#ffd700;
+margin-bottom:15px;
+}
+
+/* ABOUT */
+
+.about{
+max-width:900px;
+margin:auto;
+text-align:center;
+opacity:.9;
+}
+
+/* CTA */
+
+.cta{
+background:#0c1020;
+text-align:center;
+padding:100px 20px;
+}
+
+.btn{
+margin-top:30px;
+display:inline-block;
+padding:16px 50px;
+border-radius:50px;
+background:linear-gradient(90deg,#d4af37,#ffd700);
+color:black;
+text-decoration:none;
+font-weight:600;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+}
+
+.contact p{margin-top:10px}
+
+/* FOOTER */
+
+footer{
+background:black;
+padding:40px;
+text-align:center;
+opacity:.8;
+}
+
+/* WHATSAPP */
+
+.whatsapp{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#25d366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:600;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+.hero h1{font-size:45px}
+.title{font-size:30px}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<div class="hero">
+<div>
+<h1 class="gold">Hillcrest Institute</h1>
+<p>Premium Coaching for Classes 8–12<br>
+Now Serving <span class="gold">Kayakuchi</span></p>
+<div class="badge">Admissions Opening Shortly</div>
+</div>
+</div>
+
+<!-- ABOUT -->
+
+<section>
+<h2 class="title gold">Welcome to Hillcrest</h2>
+<p class="about">
+Hillcrest Institute is a modern coaching academy built with one mission — to deliver elite education
+to students of Classes 8 to 12 in Kayakuchi. We combine strong academic foundations, disciplined
+learning habits, and personal mentorship to help students excel in school and prepare confidently
+for future competitive paths.
+<br><br>
+We believe premium education should be accessible. That’s why Hillcrest offers world-class teaching
+at student-friendly fees.
+</p>
+</section>
+
+<!-- COURSES -->
+
+<section>
+<h2 class="title gold">Programs Offered</h2>
+
+<div class="grid">
+<div class="card">
+<h3>Class 8–9 Foundation</h3>
+<p>Concept clarity, study discipline, exam preparation and confidence building.</p>
+</div>
+
+<div class="card">
+<h3>Class 10 Board Excellence</h3>
+<p>Focused board syllabus coverage, weekly tests and revision strategies.</p>
+</div>
+
+<div class="card">
+<h3>Class 11–12 Science</h3>
+<p>Advanced academics with future medical & engineering orientation.</p>
+</div>
+</div>
+
+</section>
+
+<!-- WHY -->
+
+<section>
+<h2 class="title gold">Why Choose Hillcrest?</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Small Batch System</h3>
+<p>Every student receives individual attention.</p>
+</div>
+
+<div class="card">
+<h3>Expert Mentorship</h3>
+<p>Experienced teachers with structured guidance.</p>
+</div>
+
+<div class="card">
+<h3>Regular Testing</h3>
+<p>Weekly practice, monthly evaluations and progress tracking.</p>
+</div>
+
+<div class="card">
+<h3>Career Guidance</h3>
+<p>Stream selection and future planning support.</p>
+</div>
+
+</div>
+</section>
+
+<!-- FACILITIES -->
+
+<section>
+<h2 class="title gold">Our Facilities</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Smart Classrooms</h3>
+<p>Modern teaching tools for effective learning.</p>
+</div>
+
+<div class="card">
+<h3>Peaceful Environment</h3>
+<p>Distraction-free academic atmosphere.</p>
+</div>
+
+<div class="card">
+<h3>Doubt Clearing Sessions</h3>
+<p>Dedicated time for questions and clarification.</p>
+</div>
+
+</div>
+</section>
+
+<!-- ADMISSION -->
+
+<section class="cta">
+<h2 class="gold">Admissions Opening Soon</h2>
+<p style="margin-top:15px">
+Low Cost • High Quality • Professional Environment<br>
+Limited Seats Available
+</p>
+
+<a class="btn" href="#">Register Your Interest</a>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact">
+<h2 class="title gold">Visit Us</h2>
+<p>Hillcrest Institute</p>
+<p><strong>Kayakuchi</strong></p>
+<p>Classes 8–12 Coaching</p>
+<p>Opening Shortly</p>
+</section>
+
+<footer>
+Hillcrest Institute – Kayakuchi<br>
+Premium Education • Affordable Fees<br><br>
+© 2026 Hillcrest Institute
+</footer>
+
+<a class="whatsapp" href="#">WhatsApp Us</a>
+
+</body>
+</html>
